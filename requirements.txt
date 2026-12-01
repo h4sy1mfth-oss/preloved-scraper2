@@ -1,1 +1,4 @@
-
+selenium
+webdriver-manager
+streamlit
+pandas
